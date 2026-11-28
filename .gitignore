@@ -1,0 +1,7 @@
+.env
+.env.*
+*.token
+__pycache__/
+*.pyc
+runtime/
+backups/
